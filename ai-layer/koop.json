@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "npmClient": "npm",
+  "type": "app",
+  "plugins": [
+    {
+      "type": "provider",
+      "name": "ai-layer",
+      "srcPath": "providers/ai-layer",
+      "local": true
+    }
+  ]
+}
