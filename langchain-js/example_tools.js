@@ -64,7 +64,7 @@ const response = await agentExecutor.invoke({
 
 
 console.log(`< ${query}`);
-console.log(`> ${response.content}`);
+console.log(`> ${response.output}`);
 
 
 
